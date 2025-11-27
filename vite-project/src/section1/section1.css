@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.left {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.productsgrid {
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-items: center;
+}
+
+.productcard {
+    width: 100%;
+    max-width: 260px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.productcard img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+}
+
+.red {
+    margin-top: 10px;
+    background: #ff4444;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.productcard img {
+    width: 100%;
+    height: 26vh;
+    object-fit: contain;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 10vh;
+    justify-content: space-between;
+    align-items: center;
+}
+.imm {
+    width: 10vw;
+    height: 5vh;
+}
+.znak {
+    display: flex;
+    justify-content: space-evenly;
+    width: 8vw;
+}
+.knop {
+    display: flex;
+    justify-content: space-evenly;
+    width: 8vw;
+}
+.navig {
+    width: 30vw;
+    display: flex;
+    justify-content: space-evenly;
+    color: black;
+}
+.sec1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+a {
+    text-decoration: none;
+    color: black;
+    
+}
